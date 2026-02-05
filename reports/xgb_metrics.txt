@@ -1,0 +1,5 @@
+XGBoost evaluation
+Train rows: 13897   Test rows: 3475
+Features: 15
+Test MAE: 2.3226
+Test RMSE: 4.4320
